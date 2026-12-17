@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FRAME  /  个人作品集</title>
+<meta name="description" content="动画混剪、短视频广告与动画作品。观看成片，了解背后的剪辑选择。">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<header><div class="wrap bar">
+<a class="logo" href="#top"><img src="mark.svg" alt=""><strong>FRAME</strong><span>个人作品集</span></a>
+<nav><a class="active" href="#top">首页</a><a href="#works">视频作品</a><a href="#about">关于我</a></nav>
+<div class="headTools"><a class="resumeLink" href="#resume">查看简历 ↓</a><button class="indexBtn" id="listBtn" aria-haspopup="dialog">作品索引 <span>↗</span></button></div>
+</div></header>
+<main>
+<section id="home" aria-label="首页推荐">
+<div class="heroArt"></div>
+<div class="wrap hero">
+<div class="intro">
+<div class="kicker">PORTFOLIO　/　2026</div>
+<h1>视频创作<br>与数字营销<span>.</span></h1>
+<p>动画混剪 <i>/</i> 电商短视频 <i>/</i> 动画与科普</p>
+<div class="actions"><button id="heroPlay" class="primary"><b></b>播放《双龙》</button><button id="heroProcess" aria-haspopup="dialog">查看创作过程 ↗</button></div>
+</div>
+<div class="slider"><div><span id="slideName">守望先锋 · 双龙</span><time id="slideTime">00:30</time></div><div id="dots"></div></div>
+</div>
+</section>
+<section class="wrap block" id="works">
+<div class="heading"><h2>精选项目</h2><small id="total" aria-live="polite">15 部作品</small><div class="filters" id="filters" role="group" aria-label="筛选作品"></div></div>
+<div id="grid"></div>
+</section>
+<section class="wrap block" id="about">
+<div class="heading"><h2>关于我</h2><small>ABOUT ME</small></div>
+<div class="bio"><div><h3>金涛<span>.</span></h3>
+<p class="resumeRole">杭州　/　内容运营与数字营销</p>
+<div class="contact"><a href="tel:13429691682">13429691682</a><a href="金涛简历.pdf" download="金涛简历.pdf">下载简历 ↓</a></div></div>
+<div class="experience">
+<p>13 年市场营销与运营经验，兼具内容创作、用户增长与团队管理能力。</p>
+<p>擅长短视频策划与剪辑、自然流量获客及商业转化，具备百人团队管理经验。曾实现自然流量日均新增注册用户 <strong>100+</strong>，月流水稳定在 <strong>40 万元以上</strong>。</p>
+<p>熟练运用 AI 技术搭建自动化工作流，提升内容生产、市场分析与运营决策效率。</p>
+</div></div>
+<div id="resume">
+<div class="cvHead"><h3>个人简历</h3><span class="tapHint">点击放大</span><a href="金涛简历.pdf" target="_blank" rel="noopener">打开 PDF ↗</a></div>
+<div class="cvPages">
+<button aria-haspopup="dialog" aria-label="放大简历第 1 页，核心能力与近期经历"><img loading="lazy" width="1785" height="2526" src="media/resume-1.webp" alt="金涛简历第一页，核心能力与近期工作经历"><span><b>01</b>核心能力与近期经历<i>放大 ↗</i></span></button>
+<button aria-haspopup="dialog" aria-label="放大简历第 2 页，项目经验与教育背景"><img loading="lazy" width="1785" height="2526" src="media/resume-2.webp" alt="金涛简历第二页，视频创作、AI 项目、管理经历及教育背景"><span><b>02</b>项目经验与教育背景<i>放大 ↗</i></span></button>
+</div></div>
+</section>
+</main>
+<footer class="wrap"><strong>FRAME　/　2026</strong><a href="#top">回到顶部 ↑</a></footer>
+<dialog id="reader" aria-label="金涛简历大图">
+<div class="modalbar"><strong>金涛 · 简历</strong><div class="turn"><button aria-label="上一页">‹</button><span id="pageNo" aria-live="polite"></span><button aria-label="下一页">›</button></div>
+<div class="scale"><button aria-label="缩小">−</button><button id="percent" aria-label="恢复默认大小"></button><button aria-label="放大">+</button></div><button class="close" aria-label="关闭简历">×</button></div>
+<div class="paperView" tabindex="0"><img alt="简历详情" draggable="false"></div>
+</dialog>
+<script src="resume.js" defer></script>
+<dialog id="player" aria-label="作品播放器"><div class="modalbar"><strong id="title"></strong><button class="close" aria-label="关闭播放器">×</button></div>
+<div class="preview"><div class="screen"><video controls playsinline preload="none"></video></div>
+<aside id="notes" hidden><small id="noteCat"></small><h3 id="idea"></h3><p id="reason"></p><div id="chapters"></div></aside></div>
+<div class="detail"><small id="meta"></small><p id="desc"></p><button id="fromPlayer">创作过程 ↗</button><button id="next">下一部 →</button></div>
+</dialog>
+<dialog id="list" aria-label="作品索引"><div class="modalbar"><strong>作品索引　/　15</strong><button class="close" aria-label="关闭索引">×</button></div><div id="rows"></div></dialog>
+<script src="process.js"></script><script src="site.js"></script>
+</body></html>
+
